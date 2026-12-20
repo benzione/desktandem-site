@@ -34,13 +34,15 @@
     <section id="setup">
       <h2>Download DeskTandem Host</h2>
       <p>Open this page on each Mac running macOS 14 or later. On iPhone, use DeskTandem on iOS 17 or later with Face ID or Touch ID.</p>
-      <p><a class="action" href="../downloads/DeskTandem-Host-1.1-2.zip" download>Download Host 1.1 for Mac <span aria-hidden="true">↓</span></a></p>
-      <p class="small">Version 1.1 (2) · Apple silicon and Intel · Local and Travel</p>
+      <p><a class="action" href="../downloads/DeskTandem-Host-1.1.1-3.zip" download>Download Host 1.1.1 for Mac <span aria-hidden="true">↓</span></a></p>
+      <p class="small">Host 1.1.1 (3) · Apple silicon and Intel · Works with DeskTandem 1.1 on iPhone</p>
       <p>Open the ZIP, drag DeskTandem Host into Applications, then open the app. Sharing starts off. If you already have Host 1.0, <a href="#updates">replace it once</a> to get the built-in updater.</p>
-      <p>Using DeskTandem 1.0 on iPhone? <a href="../downloads/DeskTandem-Host-1.0-1.zip" download>Download Host 1.0 (1) for Mac</a> and follow the Local steps. Travel requires version 1.1 on both devices.</p>
+      <p>Using DeskTandem 1.0 on iPhone? <a href="../downloads/DeskTandem-Host-1.0-1.zip" download>Download Host 1.0 (1) for Mac</a> and follow the Local steps. Travel requires 1.1 or later on both devices.</p>
       <details>
         <summary>Verify your Mac download</summary>
         <p>Look for the developer name Eyal Ben-Zion. Keep macOS security checks on. If macOS cannot verify the app, stop and <a href="#contact">contact support</a>.</p>
+        <p>The SHA-256 checksum of the <strong>1.1.1 (3)</strong> ZIP is <code>7fd73d2c556bbeb0cbe714b28716e6b2abd38ac4ce9b37bfd84a3cd619ae5711</code>.</p>
+        <p><a href="../downloads/DeskTandem-Host-1.1-2.zip" download>Previous release · Host 1.1 (2)</a></p>
         <p>The SHA-256 checksum of the <strong>1.1 (2)</strong> ZIP is <code>a45761370172e19d17cf1838c95ba7b20d25d0a851db332955910b67deecbf15</code>.</p>
         <p>The SHA-256 checksum of the <strong>1.0 (1)</strong> ZIP is <code>2a0a1767c1e9b09c7372ec8f3faeeaf848f8108433fd45d1a96c50a59f56137c</code>.</p>
       </details>
@@ -103,6 +105,7 @@
     <section id="approvals">
       <h2>When a website or Mac asks for Touch ID</h2>
       <p>Face ID unlocks DeskTandem on your iPhone. It can’t approve a Touch ID prompt on the Mac. The <a href="https://developer.apple.com/news/?id=21mnmxow">nearby-device passkey option</a> needs the devices to be near each other.</p>
+      <p class="notice"><strong>Host 1.1.1 pauses Travel for protected input.</strong> When it detects a secure prompt, it disconnects the stream and blocks new connections. After the prompt clears, wait a few seconds and unlock DeskTandem on your iPhone to reconnect. The original time limit still applies. If a prompt stays open, it may require someone at the Mac. Local sharing ends and must be restarted on the Mac.</p>
       <h3>For websites</h3>
       <p>Before you leave, sign in on the Mac and set up the service’s own phone approval option, if available. Test it while you’re nearby. When away, look for <strong>Try another way</strong> or <strong>Sign-in options</strong> before choosing Mac AutoFill. Some services still require a password or a nearby device.</p>
       <ul>
@@ -124,7 +127,7 @@
     </section>
     <section id="updates">
       <h2>Update DeskTandem Host</h2>
-      <p><strong>From 1.0 to 1.1.</strong> Stop sharing, quit DeskTandem Host and <a href="#setup">download Host 1.1</a> on each Mac. Open the ZIP and drag the app into the Applications folder that contains your existing copy. Choose Replace, then reopen the app and check its permissions.</p>
+      <p><strong>From 1.0 to 1.1.1.</strong> Stop sharing, quit DeskTandem Host and <a href="#setup">download Host 1.1.1</a> on each Mac. Open the ZIP and drag the app into the Applications folder that contains your existing copy. Choose Replace, then reopen the app and check its permissions.</p>
       <p><strong>From 1.1 onward.</strong> Stop sharing and choose <strong>Check for Updates…</strong> in DeskTandem Host. If a newer version is available, select <strong>Install Update</strong> and follow the prompts. The built-in Sparkle updater checks this website over HTTPS and verifies signed updates. <a href="../privacy/#updates">How update checks work</a>.</p>
       <p>Update the iPhone app separately in TestFlight if you’re a tester, or in the App Store if you installed it there.</p>
     </section>
@@ -132,7 +135,7 @@
       <h2>Troubleshooting</h2>
       <details>
         <summary>Travel is missing or can’t connect</summary>
-        <p>Check that both apps are on 1.1, you paired with Include Travel and the Mac’s Travel time hasn’t expired. Confirm Tailscale is connected on both devices and allows your iPhone to reach the Mac on TCP port 49271. Check cellular access for DeskTandem and Tailscale on iPhone.</p>
+        <p>Check that both apps are on 1.1 or later, you paired with Include Travel and the Mac’s Travel time hasn’t expired. Confirm Tailscale is connected on both devices and allows your iPhone to reach the Mac on TCP port 49271. Check cellular access for DeskTandem and Tailscale on iPhone.</p>
         <p>Travel requires one active tunnel with a matching private IPv4 address on each device. Another VPN may conflict. If a saved address changed, revoke and forget that pairing and pair again in person. Travel never switches to Local automatically. If Travel has stopped, restart it on the Mac.</p>
       </details>
       <details>

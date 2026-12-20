@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>DeskTandem Host</title>
         <sparkle:bundleIdentifier>io.toomuchdata.desktandem.host</sparkle:bundleIdentifier>
         <item>
-            <title>1.1</title>
-            <pubDate>Sun, 20 Dec 2026 23:38:10 +0200</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <title>1.1.1</title>
+            <pubDate>Mon, 21 Dec 2026 00:02:29 +0200</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://desktandem.toomuchdata.io/downloads/DeskTandem-Host-1.1-2.zip" length="2295227" type="application/octet-stream" sparkle:edSignature="01v3F2qfL3d2a4k3Z3A8Mm9GBPIs0+n4fatfn4JTKbVs71ouxQapAdtsUE5qPNWQaEL7dF5XaOTC0LYqbL+SBA=="></enclosure>
+            <enclosure url="https://desktandem.toomuchdata.io/downloads/DeskTandem-Host-1.1.1-3.zip" length="2303837" type="application/octet-stream" sparkle:edSignature="19ApXw1fBt2A9IHLo0+jgyk+9h0C5V+v3/WiWv8/xJUD+MRyrOjCEQpLRiQ3kerRunxkz/S3O8XCZpy7R/jeAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: S3C+10NYuoGQSD6tg6mwXMf+fxVJnNY6VLvSKuXW8oVMhlDVgbk/UtAA+t6RPUyWGczPwxyNlFXXSAXBxwCqDQ==
-length: 1125
+edSignature: RJAndQEuIG4uosgkhHn22nkFbYYRSVIjs4ZcUCJPcwtdT7l0ouXpZwhCXB9gSrdc/EicuIBMo6TPWhzXkxUxDA==
+length: 1131
 -->
