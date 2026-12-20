@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101621">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How to pair your iPhone with one or two Macs, switch displays, stop sharing, and troubleshoot DeskTandem.">
+  <title>Setup and support · DeskTandem</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="../"><img src="../icon.png" width="36" height="36" alt="">DeskTandem</a>
+    <nav aria-label="Main"><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a></nav>
+  </header>
+  <main class="article" id="main">
+    <p class="eyebrow">Support</p>
+    <h1>Pair your first Mac</h1>
+    <p class="intro">Start beside your Mac with your iPhone. You’ll approve the connection on both devices.</p>
+    <p><strong>Trying the app first?</strong> Open Practice on your iPhone to try the controls offline. Practice uses sample desktops.</p>
+
+    <section id="setup">
+      <h2>Before you start</h2>
+      <p>You need DeskTandem on an iPhone running iOS 17 or later with Face ID or Touch ID set up. Each Mac needs macOS 14 or later and the DeskTandem Host companion.</p>
+      <p>DeskTandem is in development. There’s no public Mac download yet. If you have a local test build from the developer, open DeskTandem Host on your Mac. Keep macOS security checks on.</p>
+      <p>Connect the devices to the same trusted local network. Your Mac can use Ethernet if it reaches the same network as the iPhone’s Wi-Fi. Keep the Mac awake and unlocked in a private place.</p>
+    </section>
+    <section>
+      <h2>Connect in four steps</h2>
+      <ol>
+        <li><strong>Allow sharing on the Mac.</strong> In System Settings → Privacy &amp; Security, allow DeskTandem Host to use Screen Recording to show your display and Accessibility to control the pointer and keyboard. The recording setting may be called Screen &amp; System Audio Recording. Reopen the host if prompted.</li>
+        <li><strong>Start pairing on the Mac.</strong> Authenticate locally when prompted. Keep the temporary QR code private. If it expires, start again.</li>
+        <li><strong>Scan from DeskTandem on iPhone.</strong> Use Face ID or Touch ID when prompted. Allow camera access to scan. Allow Local Network access on each device when asked.</li>
+        <li><strong>Compare both codes.</strong> Approve the request on your Mac only when the codes match. Enable sharing in DeskTandem Host and select the Mac on your iPhone.</li>
+      </ol>
+      <p>Repeat these steps on the second Mac with the same iPhone. Each Mac pairs with one iPhone at a time.</p>
+    </section>
+    <section>
+      <h2>Control one Mac or both</h2>
+      <p>View both previews to keep an eye on each desktop. Select one Mac to focus on it. Use the display control to switch monitors on that Mac. Zoom in to read small text and move the pointer on the trackpad.</p>
+      <ul>
+        <li><strong>Move and click.</strong> Slide one finger to move the pointer. Tap to click or double-tap to double-click.</li>
+        <li><strong>Scroll and right-click.</strong> Slide two fingers to scroll or tap with two fingers to right-click.</li>
+        <li><strong>Drag across the screen.</strong> Choose Drag, slide the pointer as far as you need, then choose Drop.</li>
+        <li><strong>Use VoiceOver.</strong> On the trackpad, use the Actions rotor to move the pointer or scroll.</li>
+      </ul>
+      <p><strong>Check the active window before typing.</strong> Keyboard input goes to the focused app on the Mac, even if its window is on another display.</p>
+      <p>To repeat an action on both Macs, check both pointers and windows, then confirm linked control. Each Mac acts on its own current state. If one falls behind or disconnects, the results can differ. Return to one Mac before typing private information or making changes you can’t undo.</p>
+    </section>
+    <section id="stop">
+      <h2>Stop sharing or remove access</h2>
+      <p>Disconnect on your iPhone to end a session. Turn off sharing in DeskTandem Host to prevent new connections. If you lose your iPhone, revoke the pairing on <strong>each Mac</strong> before pairing a replacement.</p>
+      <p>To remove a Mac, revoke the iPhone on that Mac and forget the Mac on your iPhone. You can also withdraw the host’s permissions in System Settings → Privacy &amp; Security.</p>
+    </section>
+    <section>
+      <h2>Troubleshooting</h2>
+      <details>
+        <summary>My iPhone can’t find a Mac</summary>
+        <p>Check that the Mac is awake, unlocked and sharing. Check Local Network access in Settings → Privacy &amp; Security on the iPhone and in System Settings on supported Macs. Guest Wi-Fi can isolate devices. Try your private network. Leave router ports closed.</p>
+      </details>
+      <details>
+        <summary>The pairing codes differ</summary>
+        <p>Cancel the request on both devices. Make sure you’re beside the intended Mac, then start a fresh pairing. Never send a QR code or verification code to anyone, including support.</p>
+      </details>
+      <details>
+        <summary>I see the screen but can’t click</summary>
+        <p>Check Accessibility access for DeskTandem Host on the Mac. Reopen the host if prompted and reconnect. Some protected apps and system dialogs restrict remote input. Handle those directly on your Mac.</p>
+      </details>
+      <details>
+        <summary>The session ended</summary>
+        <p>Leaving the iPhone app, a sleeping Mac or a lost connection can stop the session. Return to your private network, check sharing on the Mac, then unlock DeskTandem and reconnect.</p>
+      </details>
+      <details>
+        <summary>I changed phones or biometric settings</summary>
+        <p>Pairing credentials stay on the original iPhone. If authentication no longer works after a change, revoke the old pairing on each Mac, forget the Mac in the app and pair again.</p>
+      </details>
+    </section>
+    <section id="contact">
+      <h2>Contact support</h2>
+      <p>Email Eyal Ben-Zion at <a href="mailto:eyal.benzion@gmail.com">eyal.benzion@gmail.com</a>. Include your iOS and macOS versions and what happened. Leave out passwords, pairing codes, private desktop images and sensitive logs.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Eyal Ben-Zion</span>
+    <a href="../privacy/">Privacy policy</a>
+  </footer>
+</body>
+</html>
