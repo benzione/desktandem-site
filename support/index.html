@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101621">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="How to pair your iPhone with one or two Macs, switch displays, stop sharing, and troubleshoot DeskTandem.">
+  <meta name="description" content="Download DeskTandem Host for Mac, pair your iPhone, set up Travel with Tailscale, switch displays, stop sharing or troubleshoot a connection.">
   <title>Setup and support · DeskTandem</title>
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
@@ -19,47 +19,106 @@
   <main class="article" id="main">
     <p class="eyebrow">Support</p>
     <h1>Pair your first Mac</h1>
-    <p class="intro">Start beside your Mac with your iPhone. You’ll approve the connection on both devices.</p>
-    <p><strong>Trying the app first?</strong> Open Practice on your iPhone to try the controls offline. Practice uses sample desktops.</p>
+    <p class="intro">Start beside your Mac with your iPhone. Choose Local for home Wi-Fi or set up Travel before you leave.</p>
+    <nav class="topics" aria-label="Setup and support topics">
+      <a href="#setup">Download</a>
+      <a href="#pair">Local</a>
+      <a href="#travel">Travel</a>
+      <a href="#controls">Controls</a>
+      <a href="#stop">Revoke access</a>
+      <a href="#updates">Updates</a>
+      <a href="#help">Help</a>
+    </nav>
 
     <section id="setup">
-      <h2>Before you start</h2>
-      <p>You need DeskTandem on an iPhone running iOS 17 or later with Face ID or Touch ID set up. Each Mac needs macOS 14 or later and the DeskTandem Host companion.</p>
-      <p><a class="action" href="../downloads/DeskTandem-Host-1.0-1.zip" download>Download DeskTandem Host for Mac</a></p>
-      <p>Version 1.0 (1) · Apple silicon and Intel · Signed and notarized. Open the ZIP, drag DeskTandem Host into Applications, then open it. Sharing starts off. The companion has no preconfigured iPhone or access to any other Mac.</p>
-      <details><summary>Verify this download</summary><p>Look for the developer name Eyal Ben-Zion. The SHA-256 checksum of the ZIP is <code style="overflow-wrap:anywhere">2a0a1767c1e9b09c7372ec8f3faeeaf848f8108433fd45d1a96c50a59f56137c</code>.</p></details>
-      <p>Connect the devices to the same trusted local network. Your Mac can use Ethernet if it reaches the same network as the iPhone’s Wi-Fi. Keep the Mac awake and unlocked in a private place.</p>
+      <h2>Download DeskTandem Host</h2>
+      <p>Open this page on each Mac running macOS 14 or later. On iPhone, use DeskTandem on iOS 17 or later with Face ID or Touch ID.</p>
+      <p><a class="action" href="../downloads/DeskTandem-Host-1.1-2.zip" download>Download Host 1.1 for Mac <span aria-hidden="true">↓</span></a></p>
+      <p class="small">Version 1.1 (2) · Apple silicon and Intel · Local and Travel</p>
+      <p>Open the ZIP, drag DeskTandem Host into Applications, then open the app. Sharing starts off. If you already have Host 1.0, <a href="#updates">replace it once</a> to get the built-in updater.</p>
+      <p>Using DeskTandem 1.0 on iPhone? <a href="../downloads/DeskTandem-Host-1.0-1.zip" download>Download Host 1.0 (1) for Mac</a> and follow the Local steps. Travel requires version 1.1 on both devices.</p>
+      <details>
+        <summary>Verify your Mac download</summary>
+        <p>Look for the developer name Eyal Ben-Zion. Keep macOS security checks on. If macOS cannot verify the app, stop and <a href="#contact">contact support</a>.</p>
+        <p>The SHA-256 checksum of the <strong>1.1 (2)</strong> ZIP is <code>a45761370172e19d17cf1838c95ba7b20d25d0a851db332955910b67deecbf15</code>.</p>
+        <p>The SHA-256 checksum of the <strong>1.0 (1)</strong> ZIP is <code>2a0a1767c1e9b09c7372ec8f3faeeaf848f8108433fd45d1a96c50a59f56137c</code>.</p>
+      </details>
+      <p><strong>Trying the app first?</strong> Choose Practice on iPhone to use sample desktops offline.</p>
     </section>
-    <section>
-      <h2>Connect in four steps</h2>
+    <section id="pair">
+      <h2>Pair on your home network</h2>
+      <p>Connect both devices to the same trusted Wi-Fi. Ethernet works for a Mac on the same local network. For cellular access later, <a href="#travel">prepare Travel first</a>.</p>
       <ol>
-        <li><strong>Allow sharing on the Mac.</strong> In System Settings → Privacy &amp; Security, allow DeskTandem Host to use Screen Recording to show your display and Accessibility to control the pointer and keyboard. The recording setting may be called Screen &amp; System Audio Recording. Reopen the host if prompted.</li>
-        <li><strong>Choose Pair iPhone on the Mac.</strong> Give each Mac a different name first. Authenticate locally when prompted. Keep the temporary QR code private. If it expires, start again.</li>
-        <li><strong>Scan from DeskTandem on iPhone.</strong> Use Face ID or Touch ID when prompted. Allow camera access to scan. Allow Local Network access on each device when asked.</li>
-        <li><strong>Compare both codes.</strong> Approve the request on your Mac only when the codes match. Choose Start sharing in DeskTandem Host and select the Mac on your iPhone. Tap View both Macs to open two sessions at once.</li>
+        <li><strong>Check Mac permissions.</strong> Under System Settings → Privacy &amp; Security, allow DeskTandem Host to use Screen Recording for the display and Accessibility for the pointer and keyboard. The first setting may say Screen &amp; System Audio Recording. Reopen the host if prompted.</li>
+        <li><strong>Choose a name on each Mac.</strong> Use a different name for each. If you’ve set up Tailscale for Travel, check <strong>Include Travel</strong>. Otherwise leave it off. Choose <strong>Pair iPhone</strong>, authenticate on the Mac and keep its QR code private.</li>
+        <li><strong>Scan in DeskTandem.</strong> Tap Unlock my Macs on iPhone, authenticate, then tap Scan pairing code. Allow Camera and Local Network when prompted. Scan within two minutes.</li>
+        <li><strong>Compare all six digits.</strong> Approve the request on the Mac only if the numbers match. Each Mac pairs with one iPhone. Repeat on your second Mac.</li>
       </ol>
-      <p>Repeat these steps on the second Mac with the same iPhone. Each Mac pairs with one iPhone at a time.</p>
+      <p>For a local session, keep each Mac awake and unlocked in a private place. Select Local where shown, then choose <strong>Start sharing</strong> on each Mac. Within 15 minutes, unlock DeskTandem on iPhone and tap a name or <strong>View both Macs</strong>. Local works without Tailscale.</p>
     </section>
-    <section>
+    <section id="travel">
+      <p class="eyebrow">DeskTandem 1.1</p>
+      <h2>Set up Travel before you leave</h2>
+      <p>Travel uses a private Tailscale connection over cellular or another Wi-Fi network. Tailscale is a separate app. DeskTandem does not provide a VPN service.</p>
+      <p class="notice"><strong>Keep your Macs physically secure.</strong> Each Mac must stay awake and unlocked. People nearby can see its screen and use it. Travel ends when the Mac locks, restarts or goes to sleep, including display sleep. DeskTandem can’t wake or unlock it remotely.</p>
+      <h3>1. Connect your devices</h3>
+      <p>Install <a href="https://tailscale.com/docs/how-to/quickstart">Tailscale</a> on the iPhone and each Mac. Stay on the same trusted Wi-Fi for pairing. Sign in with the same private account and connect all devices. Enable <a href="https://tailscale.com/docs/multifactor-auth">multifactor authentication</a> with your sign-in provider.</p>
+      <p>Review the Machines list in Tailscale and restrict access to your paired iPhone. Only enroll your own biometrics on that phone.</p>
+      <details>
+        <summary>How to limit access in Tailscale</summary>
+        <p>Check the device names and their <code>100.x</code> addresses. Investigate any unfamiliar device before continuing.</p>
+        <p>In Tailscale’s access controls, restrict TCP port <strong>49271</strong> on both Macs to the paired iPhone. Use the iPhone’s Tailscale address as the source, each Mac’s Tailscale address as a destination and <code>tcp:49271</code> as the <a href="https://tailscale.com/docs/reference/syntax/grants">network permission</a>.</p>
+        <p><a href="https://tailscale.com/docs/features/access-control/grants/grants-explained">Tailscale grants add up</a>. A narrow rule cannot cancel an existing allow-all rule. Check broader grants and access lists before relying on this restriction. Leave your router ports closed.</p>
+      </details>
+      <h3>2. Pair with Travel enabled</h3>
+      <p>Already paired for local use? Stop sharing, choose <strong>Revoke iPhone</strong> on that Mac and <strong>Forget Mac</strong> in the iPhone app. You’ll need to pair again in person.</p>
+      <ol>
+        <li>Check the host’s screen and input permissions. Give each Mac a different name and select <strong>Include Travel</strong>. Check that Private address matches the Mac’s Tailscale address.</li>
+        <li>Click <strong>Pair iPhone</strong> and authenticate on the Mac. Unlock DeskTandem on iPhone, choose <strong>Travel</strong> and tap <strong>Scan pairing code</strong>. Scan the Mac’s QR code within two minutes.</li>
+        <li>Keep DeskTandem open on iPhone and compare all six digits. Check the Travel iPhone address against Tailscale’s Machines list on the Mac. Only if both match, click <strong>Codes match • Approve iPhone</strong>. Repeat for your other Mac.</li>
+      </ol>
+      <p>DeskTandem saves both devices’ private tunnel addresses with the pairing information. See <a href="../privacy/#travel">Travel and privacy</a>.</p>
+      <h3>3. Start Travel on each Mac</h3>
+      <p>Choose <strong>Travel</strong>. Under <strong>Allow reconnections for</strong>, pick the shortest time you need from 1 hour, 8 hours, 24 hours or 7 days. Click <strong>Start Travel</strong> and authenticate on the Mac.</p>
+      <p>Keep Tailscale connected and leave the host window open. Closing that window or reaching the time limit ends access.</p>
+      <h3>4. Try it on cellular</h3>
+      <p>While still beside your Macs, turn off Wi-Fi on your iPhone and check that Tailscale stays connected. Unlock DeskTandem, choose <strong>Travel</strong> and tap a Mac or <strong>View both Macs</strong>. Try the trackpad in a blank document. Tap End, then try reconnecting.</p>
+      <p>Streaming two displays can use substantial mobile data. Check your plan and roaming charges. Travel depends on the network allowing Tailscale connections.</p>
+    </section>
+    <section id="controls">
       <h2>Control one Mac or both</h2>
       <p>Tap the name of the Mac you want to control. Use its display menu to switch monitors. Pinch the preview to zoom and slide to pan. When you control one Mac, tapping inside its selected preview can click on that desktop.</p>
       <ul>
+        <li><strong>Use the whole iPhone screen.</strong> Choose one Mac, unlink and close the keyboard. Tap the viewfinder at the top. Turn your iPhone sideways for a wider view. Choose Fill to cover the screen and pan to see the edges, or Fit to show the whole desktop. Tap the Mac name to switch Macs or displays. The chevron hides the toolbar, the dots restore it and the inward arrows return to the trackpad.</li>
         <li><strong>Move and click.</strong> Slide one finger to move the pointer. Tap to click or double-tap to double-click.</li>
         <li><strong>Scroll and right-click.</strong> Slide two fingers to scroll or tap with two fingers to right-click.</li>
         <li><strong>Drag across the screen.</strong> Choose Drag, slide the pointer as far as you need, then choose Drop.</li>
         <li><strong>Type or use shortcuts.</strong> Tap Keyboard, enter text, then tap Send. Use the Command button for Return, arrows and shortcuts. Paste uses the clipboard on that Mac.</li>
         <li><strong>Use VoiceOver.</strong> On the trackpad, use the Actions rotor to move the pointer or scroll.</li>
       </ul>
-      <p><strong>Check the active window before typing.</strong> Keyboard input goes to the focused app on the Mac, even if its window is on another display.</p>
+      <p><strong>Check the active window before typing.</strong> Click the intended window on the selected display first. Host 1.1 can block typing if it cannot identify the focused window on that display. A secure password prompt can end sharing.</p>
       <p>To repeat an action on both Macs, check both pointers and windows. Tap <strong>Link</strong>, then <strong>Link both Macs</strong>. Each Mac acts on its own current state. If one falls behind or disconnects, the results can differ. Tap <strong>Unlink</strong> before making changes you can’t undo. Enter passwords directly on your Mac.</p>
     </section>
     <section id="stop">
       <h2>Stop sharing or remove access</h2>
-      <p>Tap <strong>End</strong> on your iPhone to disconnect. Turn off sharing in DeskTandem Host to prevent new connections. If you lose your iPhone, revoke the pairing on <strong>each Mac</strong> before pairing a replacement.</p>
+      <p>Tap <strong>End</strong> on iPhone to disconnect. Travel stays available until its time limit unless stopped. To prevent new connections, choose <strong>Stop sharing</strong> in DeskTandem Host on each Mac.</p>
+      <p><strong>Lost your iPhone?</strong> <a href="https://support.apple.com/en-us/101593">Mark it as lost in Find My</a> if available. For Travel, <a href="https://tailscale.com/docs/features/access-control/device-management/how-to/remove">remove it from Tailscale</a> and secure your sign-in account. Revoke the iPhone on each Mac as soon as possible.</p>
       <p>To remove a Mac, revoke the iPhone on that Mac and forget the Mac on your iPhone. You can also withdraw the host’s permissions in System Settings → Privacy &amp; Security.</p>
     </section>
-    <section>
+    <section id="updates">
+      <h2>Update DeskTandem Host</h2>
+      <p class="notice">The signed update feed is being set up. Until it’s ready, Check for Updates may report an error. Use the verified download above for Host 1.1.</p>
+      <p><strong>From 1.0 to 1.1.</strong> Stop sharing, quit DeskTandem Host and <a href="#setup">download Host 1.1</a> on each Mac. Open the ZIP and drag the app into the Applications folder that contains your existing copy. Choose Replace, then reopen the app and check its permissions.</p>
+      <p><strong>From 1.1 onward.</strong> Stop sharing and choose <strong>Check for Updates…</strong> in DeskTandem Host. If a newer version is available, select <strong>Install Update</strong> and follow the prompts. The built-in Sparkle updater checks this website over HTTPS and verifies signed updates. <a href="../privacy/#updates">How update checks work</a>.</p>
+      <p>Update the iPhone app separately in TestFlight if you’re a tester, or in the App Store if you installed it there.</p>
+    </section>
+    <section id="help">
       <h2>Troubleshooting</h2>
+      <details>
+        <summary>Travel is missing or can’t connect</summary>
+        <p>Check that both apps are on 1.1, you paired with Include Travel and the Mac’s Travel time hasn’t expired. Confirm Tailscale is connected on both devices and allows your iPhone to reach the Mac on TCP port 49271. Check cellular access for DeskTandem and Tailscale on iPhone.</p>
+        <p>Travel requires one active tunnel with a matching private IPv4 address on each device. Another VPN may conflict. If a saved address changed, revoke and forget that pairing and pair again in person. Travel never switches to Local automatically. If Travel has stopped, restart it on the Mac.</p>
+      </details>
       <details>
         <summary>My iPhone can’t find a Mac</summary>
         <p>Check that the Mac is awake, unlocked and sharing. Check Local Network access in Settings → Privacy &amp; Security on the iPhone and in System Settings on supported Macs. Guest Wi-Fi can isolate devices. Try your private network. Leave router ports closed.</p>
@@ -74,7 +133,8 @@
       </details>
       <details>
         <summary>The session ended</summary>
-        <p>Leaving the iPhone app, a sleeping Mac, a lost connection or five minutes without input can stop sharing. If you opened both Macs together, losing one connection ends both. Return to your private network, check sharing on the Mac, then unlock DeskTandem and reconnect.</p>
+        <p>Leaving the iPhone app, losing a connection or five minutes without input can end a session. Losing one connection when viewing both Macs closes both sessions. While Travel is still active, unlock the iPhone app and reconnect. For Local, restart sharing on each Mac.</p>
+        <p>A secure prompt on the Mac, a change in permissions or a disconnected Mac tunnel can stop Travel entirely. Check the Mac in person before starting Travel again.</p>
       </details>
       <details>
         <summary>I changed phones or biometric settings</summary>
