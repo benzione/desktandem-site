@@ -25,34 +25,37 @@
     <section id="setup">
       <h2>Before you start</h2>
       <p>You need DeskTandem on an iPhone running iOS 17 or later with Face ID or Touch ID set up. Each Mac needs macOS 14 or later and the DeskTandem Host companion.</p>
-      <p>DeskTandem is in development. There’s no public Mac download yet. If you have a local test build from the developer, open DeskTandem Host on your Mac. Keep macOS security checks on.</p>
+      <p><a class="action" href="../downloads/DeskTandem-Host-1.0-1.zip" download>Download DeskTandem Host for Mac</a></p>
+      <p>Version 1.0 (1) · Apple silicon and Intel · Signed and notarized. Open the ZIP, drag DeskTandem Host into Applications, then open it. Sharing starts off. The companion has no preconfigured iPhone or access to any other Mac.</p>
+      <details><summary>Verify this download</summary><p>Look for the developer name Eyal Ben-Zion. The SHA-256 checksum of the ZIP is <code style="overflow-wrap:anywhere">2a0a1767c1e9b09c7372ec8f3faeeaf848f8108433fd45d1a96c50a59f56137c</code>.</p></details>
       <p>Connect the devices to the same trusted local network. Your Mac can use Ethernet if it reaches the same network as the iPhone’s Wi-Fi. Keep the Mac awake and unlocked in a private place.</p>
     </section>
     <section>
       <h2>Connect in four steps</h2>
       <ol>
         <li><strong>Allow sharing on the Mac.</strong> In System Settings → Privacy &amp; Security, allow DeskTandem Host to use Screen Recording to show your display and Accessibility to control the pointer and keyboard. The recording setting may be called Screen &amp; System Audio Recording. Reopen the host if prompted.</li>
-        <li><strong>Start pairing on the Mac.</strong> Authenticate locally when prompted. Keep the temporary QR code private. If it expires, start again.</li>
+        <li><strong>Choose Pair iPhone on the Mac.</strong> Give each Mac a different name first. Authenticate locally when prompted. Keep the temporary QR code private. If it expires, start again.</li>
         <li><strong>Scan from DeskTandem on iPhone.</strong> Use Face ID or Touch ID when prompted. Allow camera access to scan. Allow Local Network access on each device when asked.</li>
-        <li><strong>Compare both codes.</strong> Approve the request on your Mac only when the codes match. Enable sharing in DeskTandem Host and select the Mac on your iPhone.</li>
+        <li><strong>Compare both codes.</strong> Approve the request on your Mac only when the codes match. Choose Start sharing in DeskTandem Host and select the Mac on your iPhone. Tap View both Macs to open two sessions at once.</li>
       </ol>
       <p>Repeat these steps on the second Mac with the same iPhone. Each Mac pairs with one iPhone at a time.</p>
     </section>
     <section>
       <h2>Control one Mac or both</h2>
-      <p>View both previews to keep an eye on each desktop. Select one Mac to focus on it. Use the display control to switch monitors on that Mac. Zoom in to read small text and move the pointer on the trackpad.</p>
+      <p>Tap the name of the Mac you want to control. Use its display menu to switch monitors. Pinch the preview to zoom and slide to pan. When you control one Mac, tapping inside its selected preview can click on that desktop.</p>
       <ul>
         <li><strong>Move and click.</strong> Slide one finger to move the pointer. Tap to click or double-tap to double-click.</li>
         <li><strong>Scroll and right-click.</strong> Slide two fingers to scroll or tap with two fingers to right-click.</li>
         <li><strong>Drag across the screen.</strong> Choose Drag, slide the pointer as far as you need, then choose Drop.</li>
+        <li><strong>Type or use shortcuts.</strong> Tap Keyboard, enter text, then tap Send. Use the Command button for Return, arrows and shortcuts. Paste uses the clipboard on that Mac.</li>
         <li><strong>Use VoiceOver.</strong> On the trackpad, use the Actions rotor to move the pointer or scroll.</li>
       </ul>
       <p><strong>Check the active window before typing.</strong> Keyboard input goes to the focused app on the Mac, even if its window is on another display.</p>
-      <p>To repeat an action on both Macs, check both pointers and windows, then confirm linked control. Each Mac acts on its own current state. If one falls behind or disconnects, the results can differ. Return to one Mac before typing private information or making changes you can’t undo.</p>
+      <p>To repeat an action on both Macs, check both pointers and windows. Tap <strong>Link</strong>, then <strong>Link both Macs</strong>. Each Mac acts on its own current state. If one falls behind or disconnects, the results can differ. Tap <strong>Unlink</strong> before making changes you can’t undo. Enter passwords directly on your Mac.</p>
     </section>
     <section id="stop">
       <h2>Stop sharing or remove access</h2>
-      <p>Disconnect on your iPhone to end a session. Turn off sharing in DeskTandem Host to prevent new connections. If you lose your iPhone, revoke the pairing on <strong>each Mac</strong> before pairing a replacement.</p>
+      <p>Tap <strong>End</strong> on your iPhone to disconnect. Turn off sharing in DeskTandem Host to prevent new connections. If you lose your iPhone, revoke the pairing on <strong>each Mac</strong> before pairing a replacement.</p>
       <p>To remove a Mac, revoke the iPhone on that Mac and forget the Mac on your iPhone. You can also withdraw the host’s permissions in System Settings → Privacy &amp; Security.</p>
     </section>
     <section>
@@ -71,7 +74,7 @@
       </details>
       <details>
         <summary>The session ended</summary>
-        <p>Leaving the iPhone app, a sleeping Mac or a lost connection can stop the session. Return to your private network, check sharing on the Mac, then unlock DeskTandem and reconnect.</p>
+        <p>Leaving the iPhone app, a sleeping Mac, a lost connection or five minutes without input can stop sharing. If you opened both Macs together, losing one connection ends both. Return to your private network, check sharing on the Mac, then unlock DeskTandem and reconnect.</p>
       </details>
       <details>
         <summary>I changed phones or biometric settings</summary>
