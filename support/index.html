@@ -25,6 +25,7 @@
       <a href="#pair">Local</a>
       <a href="#travel">Travel</a>
       <a href="#controls">Controls</a>
+      <a href="#approvals">Sign-ins</a>
       <a href="#stop">Revoke access</a>
       <a href="#updates">Updates</a>
       <a href="#help">Help</a>
@@ -99,6 +100,22 @@
       <p><strong>Check the active window before typing.</strong> Click the intended window on the selected display first. Host 1.1 can block typing if it cannot identify the focused window on that display. A secure password prompt can end sharing.</p>
       <p>To repeat an action on both Macs, check both pointers and windows. Tap <strong>Link</strong>, then <strong>Link both Macs</strong>. Each Mac acts on its own current state. If one falls behind or disconnects, the results can differ. Tap <strong>Unlink</strong> before making changes you can’t undo. Enter passwords directly on your Mac.</p>
     </section>
+    <section id="approvals">
+      <h2>When a website or Mac asks for Touch ID</h2>
+      <p>Face ID unlocks DeskTandem on your iPhone. It can’t approve a Touch ID prompt on the Mac. The <a href="https://developer.apple.com/news/?id=21mnmxow">nearby-device passkey option</a> needs the devices to be near each other.</p>
+      <h3>For websites</h3>
+      <p>Before you leave, sign in on the Mac and set up the service’s own phone approval option, if available. Test it while you’re nearby. When away, look for <strong>Try another way</strong> or <strong>Sign-in options</strong> before choosing Mac AutoFill. Some services still require a password or a nearby device.</p>
+      <ul>
+        <li><a href="https://support.google.com/accounts/answer/7026266?co=GENIE.Platform%3DiOS&amp;hl=en">Google</a> can send a sign-in prompt to an eligible Google app such as Gmail on your iPhone.</li>
+        <li><a href="https://support.microsoft.com/en-us/authenticator/sign-in-using-microsoft-authenticator">Microsoft Authenticator</a> supports phone sign-in for eligible accounts. Match the number shown for your request.</li>
+        <li><a href="https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/accessing-github-using-two-factor-authentication">GitHub Mobile</a> can approve a second factor after the initial sign-in.</li>
+        <li><a href="https://support.apple.com/en-us/102606">Apple Account</a> verification can use a trusted phone for the second step. This does not grant Mac administrator access.</li>
+      </ul>
+      <p>Approve only a request you just started and recognize. Opening another app can end the remote session. For Travel, return to DeskTandem, unlock again and reconnect within the original time limit. If a site offers no suitable option, use its official iPhone app or Safari on the phone. This signs in on the phone only.</p>
+      <h3>For software installs and system changes</h3>
+      <p>Complete protected steps directly on the Mac using Touch ID or the Mac password when macOS offers that option. Prepare any necessary software and permissions before traveling. A nearby <a href="https://support.apple.com/en-ca/102442">Apple Watch</a> can approve some requests. It can’t approve them from another location.</p>
+      <p>Do not enter Mac administrator passwords through the remote keyboard. Keep Touch ID, AutoFill protection and two-factor authentication enabled. DeskTandem cannot identify every website sign-in screen.</p>
+    </section>
     <section id="stop">
       <h2>Stop sharing or remove access</h2>
       <p>Tap <strong>End</strong> on iPhone to disconnect. Travel stays available until its time limit unless stopped. To prevent new connections, choose <strong>Stop sharing</strong> in DeskTandem Host on each Mac.</p>
@@ -107,7 +124,6 @@
     </section>
     <section id="updates">
       <h2>Update DeskTandem Host</h2>
-      <p class="notice">The signed update feed is being set up. Until it’s ready, Check for Updates may report an error. Use the verified download above for Host 1.1.</p>
       <p><strong>From 1.0 to 1.1.</strong> Stop sharing, quit DeskTandem Host and <a href="#setup">download Host 1.1</a> on each Mac. Open the ZIP and drag the app into the Applications folder that contains your existing copy. Choose Replace, then reopen the app and check its permissions.</p>
       <p><strong>From 1.1 onward.</strong> Stop sharing and choose <strong>Check for Updates…</strong> in DeskTandem Host. If a newer version is available, select <strong>Install Update</strong> and follow the prompts. The built-in Sparkle updater checks this website over HTTPS and verifies signed updates. <a href="../privacy/#updates">How update checks work</a>.</p>
       <p>Update the iPhone app separately in TestFlight if you’re a tester, or in the App Store if you installed it there.</p>

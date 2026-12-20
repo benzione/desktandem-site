@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>DeskTandem Host</title>
+        <sparkle:bundleIdentifier>io.toomuchdata.desktandem.host</sparkle:bundleIdentifier>
+        <item>
+            <title>1.1</title>
+            <pubDate>Sun, 20 Dec 2026 23:38:10 +0200</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://desktandem.toomuchdata.io/downloads/DeskTandem-Host-1.1-2.zip" length="2295227" type="application/octet-stream" sparkle:edSignature="01v3F2qfL3d2a4k3Z3A8Mm9GBPIs0+n4fatfn4JTKbVs71ouxQapAdtsUE5qPNWQaEL7dF5XaOTC0LYqbL+SBA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: S3C+10NYuoGQSD6tg6mwXMf+fxVJnNY6VLvSKuXW8oVMhlDVgbk/UtAA+t6RPUyWGczPwxyNlFXXSAXBxwCqDQ==
+length: 1125
+-->
