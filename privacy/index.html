@@ -17,11 +17,11 @@
     <nav aria-label="Main"><a href="../support/">Support</a><a href="./" aria-current="page">Privacy</a></nav>
   </header>
   <main class="article" id="main">
-    <p class="eyebrow">Updated December 20, 2026</p>
+    <p class="eyebrow">Updated December 23, 2026</p>
     <h1>Privacy policy</h1>
     <p class="intro">DeskTandem sends your desktop and controls between your paired devices. Eyal Ben-Zion, the developer, does not receive your screen images, keystrokes or pairing secrets through these sessions.</p>
-    <p>This policy covers DeskTandem for iPhone, DeskTandem Host for Mac and this website. The apps require no DeskTandem account and contain no advertising or analytics. The developer does not sell app data or share it for tracking.</p>
-    <p>Version 1.0 and Local mode in 1.1 use your local network. The optional <a href="#travel">Travel mode in 1.1</a> uses a separate private network you set up with Tailscale.</p>
+    <p>This policy covers DeskTandem for iPhone, DeskTandem Host and Host Beta for Mac, and this website. The apps require no DeskTandem account and contain no advertising or analytics. The developer does not sell app data or share it for tracking.</p>
+    <p>Version 1.0 and Local mode use your local network. The optional <a href="#travel">Travel mode in 1.1 and later</a> uses a separate private network you set up with Tailscale. Version 1.3 remembers your last Local or Travel selection on this iPhone.</p>
     <section>
       <h2>When you pair</h2>
       <p>The iPhone camera reads a temporary QR code from the Mac. The app processes the scan locally. Keep the code private because it contains a pairing secret.</p>
@@ -36,9 +36,17 @@
     </section>
     <section>
       <h2>During a session</h2>
-      <p>The Mac uses screen recording permission to stream images of the selected display and sends display names and dimensions to the paired iPhone. The iPhone sends pointer movement, clicks, scrolling, text and shortcuts to the Mac. The Mac uses Accessibility permission to carry out your actions. Linked control can send input to both Macs.</p>
+      <p>In Local and ordinary Travel, the Mac uses screen recording permission to stream images of the selected display and sends display names and dimensions to the paired iPhone. The Mac uses Accessibility permission to carry out your actions. The iPhone sends pointer movement, clicks, scrolling, text and shortcuts to the Mac. Linked control can send input to both Macs.</p>
       <p>DeskTandem encrypts sessions with TLS. Travel carries that connection through your Tailscale tunnel. The apps process screen images and input in memory without keeping a recording or keystroke history. They do not stream audio. Practice uses local sample content.</p>
       <p>Anyone who can see the physical displays may see your activity. Notifications can appear in the stream. Apps on the Mac may save or transmit information you enter according to their own settings and policies.</p>
+    </section>
+    <section id="sign-in">
+      <h2>Face ID entry and Locked Travel in 1.3</h2>
+      <p>When you enable Face ID password entry during pairing, the iPhone creates a signing key protected by Face ID in its Secure Enclave. The Mac stores the corresponding public key. The iPhone uses the signing key to authorize supported requests. Your biometric data stays on the iPhone.</p>
+      <p>For supported prompts in Local or ordinary Travel, Host Beta hides the desktop and can send the prompt text and button label to your iPhone. A password you submit goes to the paired Mac for that prompt. Confirmation is a separate action.</p>
+      <p>With <a href="../support/#locked-travel">Locked Travel</a>, Host Beta sends the Mac account name to the iPhone. Each connection requires Face ID and the account password. The iPhone sends the password over the encrypted connection to Host Beta, which passes it to Apple Screen Sharing on the same Mac for authentication. DeskTandem does not save the password or send it to the developer.</p>
+      <p>Apple Screen Sharing supplies the desktop and receives controls in this mode. DeskTandem checks the image in memory for a blank screen before enabling control. If you choose Private typing, the text goes to the focused field on the selected Mac. Check the field first because DeskTandem cannot verify where the text will land.</p>
+      <p>Restrict Apple Screen Sharing to your account and block direct network access to port 5900. Stopping DeskTandem or revoking an iPhone does not disable Apple Screen Sharing. Turn it off separately in System Settings → General → Sharing.</p>
     </section>
     <section>
       <h2>How to remove your data</h2>
@@ -48,7 +56,7 @@
     </section>
     <section id="updates">
       <h2>Mac updates and website visits</h2>
-      <p>Starting in version 1.1, DeskTandem Host includes the Sparkle updater. Automatic checks and system profiling are off by default. When you choose Check for Updates, Sparkle requests the update list from this website over HTTPS. The request can include the app name, app version and <a href="https://sparkle-project.org/documentation/api-reference/Classes/SPUUpdater.html">Sparkle version</a>. It does not include your pairing secrets, screen images or keystrokes.</p>
+      <p>Starting in version 1.1, the public DeskTandem Host includes the Sparkle updater. Host Beta 1.3 is updated separately. Automatic checks and system profiling are off by default. When you choose Check for Updates, Sparkle requests the update list from this website over HTTPS. The request can include the app name, app version and <a href="https://sparkle-project.org/documentation/api-reference/Classes/SPUUpdater.html">Sparkle version</a>. It does not include your pairing secrets, screen images or keystrokes.</p>
       <p>This website provides instructions, Mac downloads and updates. It has no remote control service, analytics scripts or advertising cookies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> logs IP addresses for security when you visit, download or check for updates. Its handling of web requests is covered by the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
     </section>
     <section>
